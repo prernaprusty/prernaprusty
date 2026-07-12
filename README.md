@@ -1,6 +1,6 @@
 # Prerna Prusty
 
-Cybersecurity student at **National Forensic Sciences University, Delhi** — focused on web application security, VAPT, malware analysis, and digital forensics.
+Cybersecurity student at **National Forensic Sciences University, Delhi** - focused on web application security, VAPT, malware analysis, and digital forensics.
 
 Currently interning at AKS IT Services on application security. Previously at CERT-In (MEITY) and I4C (MHA).
 
